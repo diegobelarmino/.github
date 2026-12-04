@@ -26,6 +26,7 @@ repositórios que não têm versão própria: templates de issue, template de PR
 | Repositório | O que é | Publicado |
 | --- | --- | --- |
 | [inspecao](https://github.com/diegobelarmino/inspecao) | Inspeção de peças com regras declarativas | [PyPI](https://pypi.org/project/inspecao/) |
+| [actus-api](https://github.com/diegobelarmino/actus-api) | Monorepo de pacotes WhatsApp (sessão, envio, mock, foto) | npm (pendente) |
 | [trabalho-unifecaf](https://github.com/diegobelarmino/trabalho-unifecaf) | App Flask + MySQL de qualidade e armazenamento | — |
 | [estatistica-para-devs](https://github.com/diegobelarmino/estatistica-para-devs) | Desafio de estatística com Pandas e Matplotlib | — |
 | [diegobelarmino](https://github.com/diegobelarmino/diegobelarmino) | README de perfil | — |
