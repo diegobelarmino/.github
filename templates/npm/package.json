@@ -1,0 +1,43 @@
+{
+  "name": "@diegobelarmino/NOME-DO-PACOTE",
+  "version": "0.1.0",
+  "description": "Uma frase dizendo o que o pacote resolve.",
+  "keywords": ["troque", "pelos", "termos", "de", "busca"],
+  "license": "MIT",
+  "author": "Diego Belarmino",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diegobelarmino/NOME-DO-REPO.git"
+  },
+  "bugs": {
+    "url": "https://github.com/diegobelarmino/NOME-DO-REPO/issues"
+  },
+  "homepage": "https://github.com/diegobelarmino/NOME-DO-REPO#readme",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

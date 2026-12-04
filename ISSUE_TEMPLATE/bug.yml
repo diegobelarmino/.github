@@ -1,0 +1,33 @@
+name: Bug
+description: Algo não funcionou como esperado
+labels: ["bug"]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu
+      description: Comportamento observado e o esperado.
+      placeholder: Ao rodar X, esperava Y e recebi Z.
+    validations:
+      required: true
+  - type: textarea
+    id: reproducao
+    attributes:
+      label: Como reproduzir
+      description: Passos mínimos, entradas usadas e mensagem de erro.
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente
+      placeholder: "Windows 11, Python 3.11.9, versão 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto adicional
+      description: Traceback, logs ou capturas.
+    validations:
+      required: false

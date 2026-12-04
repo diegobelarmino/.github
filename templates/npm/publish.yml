@@ -1,0 +1,45 @@
+name: Publicar no npm
+
+# Requisitos, uma vez só:
+#   1. O pacote precisa existir no registry (primeira publicação manual).
+#   2. Em npmjs.com → Settings do pacote → Trusted Publisher → GitHub Actions:
+#      owner=diegobelarmino, repository=<repo>, workflow=publish.yml, environment=npm
+#   3. Depois disso, revogue tokens de escrita do pacote (Publishing access).
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publicar:
+    name: Build e publicar
+    runs-on: ubuntu-latest
+    environment:
+      name: npm
+      url: https://www.npmjs.com/package/NOME-DO-PACOTE
+    permissions:
+      id-token: write # OIDC: obrigatório para trusted publishing e provenance
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+          package-manager-cache: false
+
+      - name: npm atualizado
+        run: npm install -g npm@latest
+
+      - run: npm ci
+
+      - run: npm run build
+
+      - run: npm test
+
+      - name: Publicar com provenance
+        run: npm publish --provenance --access public
