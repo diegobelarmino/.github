@@ -29,6 +29,7 @@ repositórios que não têm versão própria: templates de issue, template de PR
 | [actus-api](https://github.com/diegobelarmino/actus-api) | Monorepo de pacotes WhatsApp (sessão, envio, mock, foto) | npm (pendente) |
 | [trabalho-unifecaf](https://github.com/diegobelarmino/trabalho-unifecaf) | App Flask + MySQL de qualidade e armazenamento | — |
 | [estatistica-para-devs](https://github.com/diegobelarmino/estatistica-para-devs) | Desafio de estatística com Pandas e Matplotlib | — |
+| [eda-netflix-top10](https://github.com/diegobelarmino/eda-netflix-top10) | EDA reprodutível do Netflix Daily Top 10 | — |
 | [diegobelarmino](https://github.com/diegobelarmino/diegobelarmino) | README de perfil | — |
 
 ## Estrutura padrão
