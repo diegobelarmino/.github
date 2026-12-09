@@ -31,6 +31,7 @@ repositórios que não têm versão própria: templates de issue, template de PR
 | [estatistica-para-devs](https://github.com/diegobelarmino/estatistica-para-devs) | Desafio de estatística com Pandas e Matplotlib | — |
 | [eda-netflix-top10](https://github.com/diegobelarmino/eda-netflix-top10) | EDA reprodutível do Netflix Daily Top 10 | — |
 | [ml-vendas-scikit](https://github.com/diegobelarmino/ml-vendas-scikit) | Previsão de vendas com baselines e validação temporal | — |
+| [ml-irrigacao](https://github.com/diegobelarmino/ml-irrigacao) | Irrigação agrícola: regressão linear, resíduos e normalidade | — |
 | [diegobelarmino](https://github.com/diegobelarmino/diegobelarmino) | README de perfil | — |
 
 ## Estrutura padrão
