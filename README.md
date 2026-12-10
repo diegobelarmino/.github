@@ -33,6 +33,7 @@ repositórios que não têm versão própria: templates de issue, template de PR
 | [ml-vendas-scikit](https://github.com/diegobelarmino/ml-vendas-scikit) | Previsão de vendas com baselines e validação temporal | — |
 | [ml-irrigacao](https://github.com/diegobelarmino/ml-irrigacao) | Irrigação agrícola: regressão linear, resíduos e normalidade | — |
 | [ml-aluguel](https://github.com/diegobelarmino/ml-aluguel) | Predição de aluguel com regressão múltipla e inferência | — |
+| [regressao-polinomial-vendas](https://github.com/diegobelarmino/regressao-polinomial-vendas) | Receita de vendas com regressão polinomial, API e Streamlit | — |
 | [diegobelarmino](https://github.com/diegobelarmino/diegobelarmino) | README de perfil | — |
 
 ## Estrutura padrão
