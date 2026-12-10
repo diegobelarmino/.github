@@ -34,7 +34,7 @@ repositórios que não têm versão própria: templates de issue, template de PR
 | [ml-irrigacao](https://github.com/diegobelarmino/ml-irrigacao) | Irrigação agrícola: regressão linear, resíduos e normalidade | — |
 | [ml-aluguel](https://github.com/diegobelarmino/ml-aluguel) | Predição de aluguel com regressão múltipla e inferência | — |
 | [regressao-polinomial-vendas](https://github.com/diegobelarmino/regressao-polinomial-vendas) | Receita de vendas com regressão polinomial, API e Streamlit | — |
-| [arvore-decisao-fraudes](https://github.com/diegobelarmino/arvore-decisao-fraudes) | Fraudes bancárias com árvore de decisão e limiar por custo | — |
+| [arvore-decisao-fraudes](https://github.com/diegobelarmino/arvore-decisao-fraudes) | Fraudes com árvore de decisão: custo, capacidade de revisão e limite do sinal | — |
 | [diegobelarmino](https://github.com/diegobelarmino/diegobelarmino) | README de perfil | — |
 
 ## Estrutura padrão
