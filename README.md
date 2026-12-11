@@ -32,6 +32,7 @@ repositórios que não têm versão própria: templates de issue, template de PR
 | [eda-netflix-top10](https://github.com/diegobelarmino/eda-netflix-top10) | EDA reprodutível do Netflix Daily Top 10 | — |
 | [ml-vendas-scikit](https://github.com/diegobelarmino/ml-vendas-scikit) | Previsão de vendas com baselines e validação temporal | — |
 | [naive-bayes-diabetes](https://github.com/diegobelarmino/naive-bayes-diabetes) | Diabetes com Naive Bayes, validação agrupada e limiar clínico | — |
+| [regressao-logistica-pulsares](https://github.com/diegobelarmino/regressao-logistica-pulsares) | Pulsares com regressão logística, calibração e limiar | — |
 | [ml-irrigacao](https://github.com/diegobelarmino/ml-irrigacao) | Irrigação agrícola: regressão linear, resíduos e normalidade | — |
 | [ml-aluguel](https://github.com/diegobelarmino/ml-aluguel) | Predição de aluguel com regressão múltipla e inferência | — |
 | [regressao-polinomial-vendas](https://github.com/diegobelarmino/regressao-polinomial-vendas) | Receita de vendas com regressão polinomial, API e Streamlit | — |
