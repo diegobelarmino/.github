@@ -1,0 +1,17 @@
+﻿# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.idea/
+.vscode/
+*.swp
+
+# Temporários e segredos
+*.log
+*.tmp
+.env
+.env.*
+node_modules/
+.venv/
+__pycache__/
